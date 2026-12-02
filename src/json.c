@@ -9,7 +9,7 @@
 #include <string.h>
 #include <math.h>
 
-#define MIN_CAPACITY 16
+#define MIN_CAPACITY 4
 
 #define likely(x)    __builtin_expect(!!(x), 1)
 #define unlikely(x)  __builtin_expect(!!(x), 0)
